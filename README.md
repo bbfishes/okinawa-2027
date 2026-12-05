@@ -20,6 +20,8 @@
 - `index.html`：頁面骨架、沖繩路線示意圖。
 - `style.css`、`mobile.css`：響應式版型、窄手機觸控與安全區域、列印版面。
 - `data.js`：地點、每日行程、餐廳地址與資料來源、行前清單。
+- `restaurant-recommendations.js`：Instagram 影片的 8 個餐飲推薦（7 個新地點＋既有琉球的牛卡片），保留分店與現況未確認事項；不改動每日行程。
+- `tests/restaurants.cjs`：影片推薦數量、搜尋、地圖連結、來源、分店提醒與窄螢幕測試。
 - `app.js`：互動與本機儲存。
 - `icon.svg`：網站圖示。
 - `tests/smoke.cjs`：Playwright 瀏覽器冒煙測試。
