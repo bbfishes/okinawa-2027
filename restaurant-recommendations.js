@@ -2,9 +2,10 @@
 // Video identities checked against timestamped frames and audio. Address sources
 // were read on 2026-12-05. These are optional recommendations, not new bookings.
 const restaurantVideoURL='https://www.instagram.com/reel/DZRMLxmCMEh/?lqvp=MW9qMmU0eGt5a2dtdw==';
-const restaurantVideoPlaceIds=['beef','unagiShuri','fishermanTomari','sanukiya','tomariMarket','ichiranNaha','dotonbori','oceanBlue','sacchanSoba','kisekiUrasoe','itomanGyomin'];
+const restaurantVideoPlaceIds=['beef','unagiShuri','fishermanTomari','sanukiya','tomariMarket','ichiranNaha','dotonbori','oceanBlue','sacchanSoba','kisekiUrasoe','itomanGyomin','hoppepan'];
 const secondRestaurantVideoURL='https://www.instagram.com/reel/DYCPxrqBaDd/?knvt=OGdieGZ2MWN1ZWkw';
-const restaurantVideoSources=[{url:restaurantVideoURL,label:'julia520520 · 8 個餐飲推薦'},{url:secondRestaurantVideoURL,label:'yanronglu · 3 間沖繩美食'}];
+const thirdRestaurantVideoURL='https://www.instagram.com/reel/DX4KLCuqpJP/?jplx=MWl4Nmc3Z3pienFpaw==';
+const restaurantVideoSources=[{url:restaurantVideoURL,label:'julia520520 · 8 個餐飲推薦'},{url:secondRestaurantVideoURL,label:'yanronglu · 3 間沖繩美食'},{url:thirdRestaurantVideoURL,label:'achifood · Hoppepan 麵包店'}];
 Object.assign(places,{
  unagiShuri:{name:'鰻之琉紅・首里城前店',jp:'鰻の琉紅 首里城前店',address:'沖縄県那覇市首里当蔵町1-10 パレスサイドヴィラ1F',type:'餐廳',area:'那霸・首里',url:'https://fc2z500.gorp.jp/',info:'首里城附近的鰻魚飯專門店。影片約20秒的地圖日文為「鰻の琉紅 首里城前店」、英文為Ryuku Shuri，已據畫面確認。關東風蒸烤鰻重；官方目前列11:00–15:00、17:00–20:00，週一休（國定假日例外），出發前再確認。不要因影片的個人評價，保證服務、價格或免候位。'},
  fishermanTomari:{name:'大ばんぶる舞海鮮食堂・泊港店',jp:'漁師食堂 大ばんぶる舞 さかな大統漁',address:'沖縄県那覇市港町3-1-17',type:'餐廳',area:'那霸・港町',url:'https://f467711.gorp.jp/',info:'影片推薦大份量生魚片與海鮮定食。有停車場；雖稱泊港店，但不是泊港旅客碼頭旁，勿與泊魚市場地址混用。官方目前列週一、二10:00–17:00，週三至日10:00–21:00；供餐、售完及臨時休業出發前再確認。影片台幣換算與份量僅是拍攝時的體驗。'},
@@ -19,5 +20,6 @@ Object.assign(places,{
  kisekiUrasoe:{name:'Kiseki 貝出汁沖繩麵・浦添本店',jp:'貝出汁沖縄そばキセキ. 浦添本店',address:'沖縄県浦添市仲間3-22-5 たいら園茶山ビル102',type:'餐廳',area:'浦添',url:'https://www.tabirai.net/localinfo/article/article-26743/',videoURL:secondRestaurantVideoURL,info:'本支影片明確標示浦添店，沒有改成美國村分店。貝高湯結合豚骨白湯，配生麵、炙燒三層肉或軟骨豬排，另有海老出汁口味。Tabirai與沖繩麵資料庫地址一致，但兩者晚間營業資訊不同；出發前以官方Instagram @kiseki__okinawa確認時段、休息日與售完情況。'},
  itomanGyomin:{name:'糸滿漁民食堂・西崎町本店',jp:'糸満漁民食堂',address:'沖縄県糸満市西崎町4-17',type:'餐廳',area:'糸滿・南部',url:'https://www.okinawastory.jp/gourmet/600011717',videoURL:secondRestaurantVideoURL,info:'影片推薦的島魚料理食堂；此卡收錄糸滿市西崎町本店，不是那霸空港分店。沖繩觀光局頁面列魚湯及奶油煎魚等料理；午餐11:30–15:00（14:30最後點餐）、晚餐18:00–22:00（21:00最後點餐），週二及每月最後一個週一晚餐休，有停車場。實際營業依店家最新公告，可作南部海鮮用餐備選。'}
 });
+places.hoppepan={name:'Hoppepan・ほっぺパン麵包店',jp:'ほっぺパン（hoppepan）',address:'沖縄県浦添市内間2-10-10',type:'餐廳',area:'浦添・麵包／外帶',url:'https://www.instagram.com/hoppe_pan/',videoURL:thirdRestaurantVideoURL,info:'achifood影片推薦的浦添麵包店，作者特別推薦炸蝦麵包，可作外帶早餐或點心備選。店家官方Instagram目前列週四至週日10:00–19:00營業，週一至週三不在固定營業日；請先看官方當月營業日與臨時休業公告。熱門品項可能售完，影片中的補貨情況不代表任何時段都有貨。未插入原本行程。'};
 places.beef.info+=' 影片只推薦「琉球的牛」品牌、未指明唯一分店；此卡沿用原行程的恩納本館，不代表已確認影片拍攝於本館，不另重複新增。';
 for(const id of restaurantVideoPlaceIds){places[id].videoRecommended=true;places[id].videoURL ||= restaurantVideoURL;}
