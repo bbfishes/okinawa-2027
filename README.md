@@ -22,6 +22,8 @@
 - `data.js`：地點、每日行程、餐廳地址與資料來源、行前清單。
 - `restaurant-recommendations.js`：Instagram 影片的 12 個餐飲推薦（三支影片：8 個＋3 間＋Hoppepan 麵包店），每張卡片保留各自影片來源；保留分店與現況未確認事項，不改動每日行程。
 - `tests/restaurants.cjs`：影片推薦數量、搜尋、地圖連結、來源、分店提醒與窄螢幕測試。
+- `screenshot-restaurants.js`：使用者截圖加選的5家餐廳，保留原圖店名與分店不確定性，不誤標成影片來源。
+- `tests/screenshot-restaurants.cjs`：5家截圖推薦去重、原圖名稱搜尋、地址、地圖、來源分離與窄螢幕測試。
 - `app.js`：互動與本機儲存。
 - `icon.svg`：網站圖示。
 - `tests/smoke.cjs`：Playwright 瀏覽器冒煙測試。
